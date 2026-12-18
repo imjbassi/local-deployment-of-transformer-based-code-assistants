@@ -31,7 +31,7 @@ host.
 The evidence-backed technical report, its canonical LaTeX and BibTeX sources,
 Tectonic build scripts, and internal claim review are in [paper](paper). The rendered PDF is
 [One Byte, One Rank Reversal: Auditing HumanEval Pipeline Sensitivity for Base
-Code Models](paper/output/pdf/Do_Published_HumanEval_Rankings_Survive_Local_Deployment.pdf).
+Code Models](paper/output/pdf/main.pdf).
 
 ## Primary comparison
 
