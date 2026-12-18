@@ -6,7 +6,7 @@ $ErrorActionPreference = "Stop"
 $paperDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $outputDir = Join-Path $paperDir "output\pdf"
 $buildDir = Join-Path $paperDir "build"
-$finalPdf = Join-Path $outputDir "Do_Published_HumanEval_Rankings_Survive_Local_Deployment.pdf"
+$finalPdf = Join-Path $outputDir "main.pdf"
 
 New-Item -ItemType Directory -Force -Path $outputDir, $buildDir | Out-Null
 

@@ -16,8 +16,7 @@ and 43/164 HumanEval+.
 - `references.bib`: BibTeX bibliography.
 - `build.ps1` and `build.sh`: reproducible Tectonic build entry points.
 - `REVIEW.md`: claim-to-evidence and presentation review.
-- `output/pdf/Do_Published_HumanEval_Rankings_Survive_Local_Deployment.pdf`:
-  PDF compiled from `main.tex`.
+- `output/pdf/main.pdf`: PDF compiled from `main.tex`.
 
 ## Build
 
@@ -39,7 +38,7 @@ For visual review, render every page with Poppler:
 ```bash
 mkdir -p tmp/pdfs
 pdftoppm -png \
-  paper/output/pdf/Do_Published_HumanEval_Rankings_Survive_Local_Deployment.pdf \
+  paper/output/pdf/main.pdf \
   tmp/pdfs/paper
 ```
 

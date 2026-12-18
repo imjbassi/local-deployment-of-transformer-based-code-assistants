@@ -166,11 +166,5 @@ def test_manuscript_keeps_release_boundaries_explicit() -> None:
 
 
 def test_rendered_pdf_is_checked_in() -> None:
-    pdf = (
-        ROOT
-        / "paper"
-        / "output"
-        / "pdf"
-        / "Do_Published_HumanEval_Rankings_Survive_Local_Deployment.pdf"
-    )
+    pdf = ROOT / "paper" / "output" / "pdf" / "main.pdf"
     assert pdf.read_bytes().startswith(b"%PDF-")
