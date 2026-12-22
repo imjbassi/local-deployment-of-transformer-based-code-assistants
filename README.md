@@ -193,6 +193,7 @@ python scripts/analyze_starcoder2_factorial.py \
   --no-trailing-newline-sanitized artifacts/controls/prompt-newline-ablation/starcoder2-3b-no-trailing-newline.jsonl \
   --neither-sanitized artifacts/controls/prompt-newline-ablation/starcoder2-3b-no-trailing-newline-no-new-def-stop.jsonl \
   --no-trailing-newline-eval artifacts/controls/prompt-newline-ablation/starcoder2-3b-no-trailing-newline_eval_results.json \
+  --neither-eval artifacts/controls/prompt-newline-ablation/starcoder2-3b-no-trailing-newline-no-new-def-stop_eval_results.json \
   --output artifacts/controls/prompt-newline-ablation/factorial-continuation-analysis.json
 ```
 
